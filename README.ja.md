@@ -159,6 +159,6 @@ MIT License。詳細は [LICENSE](LICENSE) を参照してください。
 ## クレジット
 
 - [oguna/jsmigemo][] — 移植元の TypeScript 実装
-- [oguna/yet-another-migemo-dict][] — 辞書データ (BSD 3-Clause)
+- [oguna/yet-another-migemo-dict][yet-another-migemo-dict] — 辞書データ (BSD 3-Clause)
 - [koron/cmigemo](https://github.com/koron/cmigemo) — C/Migemo
 - [migemo](http://0xcc.net/migemo/) — 高林哲氏によるオリジナルコンセプト

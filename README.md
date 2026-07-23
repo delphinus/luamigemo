@@ -161,6 +161,6 @@ MIT License. See [LICENSE](LICENSE) for details.
 ## Credits
 
 - [oguna/jsmigemo][] — original TypeScript implementation
-- [oguna/yet-another-migemo-dict][] — dictionary data (BSD 3-Clause)
+- [oguna/yet-another-migemo-dict][yet-another-migemo-dict] — dictionary data (BSD 3-Clause)
 - [koron/cmigemo](https://github.com/koron/cmigemo) — C/Migemo
 - [migemo](http://0xcc.net/migemo/) — original concept by Satoru Takabayashi
