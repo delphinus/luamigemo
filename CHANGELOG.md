@@ -1,6 +1,13 @@
 # Changelog
 
-## [1.4.0](https://github.com/delphinus/luamigemo/compare/v1.3.0...v1.4.0) (2026-12-07)
+## [1.4.1](https://github.com/delphinus/luamigemo/compare/v1.4.0...v1.4.1) (2026-07-23)
+
+
+### Documentation
+
+* fix broken oguna/yet-another-migemo-dict link in credits ([137392e](https://github.com/delphinus/luamigemo/commit/137392e925254b49095121f67223386844882077))
+
+## [1.4.0](https://github.com/delphinus/luamigemo/compare/v1.3.0...v1.4.0) (2026-05-20)
 
 
 ### Features
